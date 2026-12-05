@@ -44,7 +44,7 @@ I have experience in software development, data scienc, data analysis, and analy
 - [github](https://github.com/fateme-ghorbani/call-center-analysis)
 
 ### Diabetes Prediction Using Artificial Neural Networks
-*Alzahra University | Under the supervision of Dr. Rezvani 
+*Alzahra University | Under the supervision of Dr. Yasaee 
 
 - Developed and evaluated an artificial neural network model to predict diabetes outcomes using the Pima Indians Diabetes dataset.
 - Evaluated model performance using classification metrics and a confusion matrix.
