@@ -54,3 +54,4 @@ I have experience in software development, data scienc, data analysis, and analy
 
 - [LinkedIn](https://www.linkedin.com/in/fateme-ghorbani-40a7b7224/)
 - [Portfolio](fateme-ghorbani.github.io)
+- [email](fateme.ghorbani81@gmail.com)
